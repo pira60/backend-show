@@ -1,0 +1,19 @@
+{
+  "name": "expense-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack MERN Expense Management System",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "seed": "cd server && node scripts/seed.js"
+  },
+  "keywords": ["mern", "mongodb", "express", "react", "expense-management"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
+
